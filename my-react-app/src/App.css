@@ -1,0 +1,130 @@
+/* Center everything on the screen */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #fff0f3; /* Light pink background */
+  margin: 0;
+  overflow: hidden;
+}
+
+.content-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.main-photo {
+  width: 400px; /* Adjusted for laptop viewing */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px; /* Space between the buttons */
+}
+
+/* Base button style to ensure equal size */
+.btn {
+width: 100px;
+  height: 50px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  /* This creates the smooth sliding animation */
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.yes-button {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.no-button {
+  background-color: #6c757d;
+  color: white;
+}
+
+.no-button-wrapper {
+  position: relative;
+  width: 100px; /* Same width as your .btn */
+  height: 50px; /* Same height as your .btn */
+}
+
+.photo-grid {
+display: flex;            /* Makes items sit in a row */
+  flex-direction: row;      /* Ensures they stay in one horizontal line */
+  justify-content: center;  /* Centers the row of photos */
+  gap: 10px;               /* Space between the photos */
+  width: 100%;
+  margin-bottom: 20px;
+  overflow: hidden;         /* Keeps everything tidy */                /* Total width of the grid */
+}
+
+.grid-photo {
+  width: 23%;               /* Allows 4 photos to fit with gap (approx 100/4) */
+  aspect-ratio: 2 / 3;      /* Keeps them as perfect squares */
+  object-fit: cover;   
+  display: block;     /* Prevents the image from stretching */
+  border-radius: 8px;       /* Adds a nice rounded corner */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Subtle hover effect for the photos */
+
+/* Adjust the card to handle the larger grid */
+.content-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 15px;             /* Space between the buttons */
+  margin-top: 20px;
+  min-height: 100px;     /* Prevents layout jump when No becomes absolute */
+  max-width: 900px;
+  width: 90%;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  margin-top: 20px;
+  background-color: transparent;
+  color: #ff4d6d;
+  border: 2px solid #ff4d6d;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+.success-view {
+  display: flex;
+  flex-direction: column; /* Stacks items vertically */
+  align-items: center;    /* Centers items horizontally */
+  justify-content: center;/* Centers items vertically in the screen */
+  gap: 30px;             /* This creates the gap between the image and text! */
+  height: 100vh;          /* Ensures it takes up the full screen height */
+}
