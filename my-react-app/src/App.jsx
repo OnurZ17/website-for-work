@@ -37,10 +37,10 @@ const ValentinePage = () => {
     <div className="container">
       <div className="content-card">
         <div className="photo-grid">
-          <img src="/photo1.jpeg" alt="Memory 1" className="grid-photo" />
-          <img src="/photo2.jpeg" alt="Memory 2" className="grid-photo" />
-          <img src="/photo3.jpeg" alt="Memory 3" className="grid-photo" />
-          <img src="/photo4.jpeg" alt="Memory 4" className="grid-photo" />
+          <img src="photo1.jpeg" alt="Memory 1" className="grid-photo" />
+          <img src="photo2.jpeg" alt="Memory 2" className="grid-photo" />
+          <img src="photo3.jpeg" alt="Memory 3" className="grid-photo" />
+          <img src="photo4.jpeg" alt="Memory 4" className="grid-photo" />
         </div>
         
         <h1>Hi Ola! <br /> Will you be my Valentine? ❤️</h1>
